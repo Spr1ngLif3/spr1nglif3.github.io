@@ -1,7 +1,7 @@
 ---
 title: TryHackMe Beach Bar - Writeup
 description: YAML playlists is a bad idea!
-tags: THM CTF
+tags: THM CTF Writeup
 ---
 
 Today we'll take a look at the [Beach Bar challenge](https://tryhackme.com/room/hh-beachbar-d849f7f7) from TryHackMe, an easy room about simple web vulnerabilities.
